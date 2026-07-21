@@ -29,7 +29,7 @@ export const reportGroups = [
     color: '#e11d48',
     reports: [
       { view: 'v_all_small_package_receivers_he', label: 'מקבלי חבילה קטנה', description: 'בדיקה רגישה לפני סגירת החלוקה' },
-      { view: 'v_senders_received_zero', label: 'שלחו ולא קיבלו', description: 'אנשים ששלחו אך לא קיבלו מאף אחד' },
+      { view: 'v_senders_received_zero_he', label: 'שלחו ולא קיבלו', description: 'אנשים ששלחו אך לא קיבלו מאף אחד' },
     ],
   },
   {
@@ -39,6 +39,18 @@ export const reportGroups = [
     color: '#7c3aed',
     reports: [
       { view: 'v_graphics_card_labels_he', label: 'כרטיסי ברכה ומדבקות', description: 'קובץ עבודה לגרפיקה ולהדפסה' },
+    ],
+  },
+  {
+    id: 'appendices',
+    label: 'נספחים',
+    description: 'דוחות מפורטים ובדיקות משלימות',
+    color: '#64748b',
+    reports: [
+      { view: 'v_deliveries_by_street_he', label: 'כמויות לפי רחוב', description: 'כמות החבילות המרוכזת לכל רחוב' },
+      { view: 'v_payments_autoreturn_all_he', label: 'רשימת כל חיובי המנויים', description: 'פירוט מלא של חיובי מנויי כל מי ששולח לי' },
+      { view: 'v_payments_cash_all_he', label: 'רשימת כל משלמי המזומן', description: 'פירוט מלא של משלמי המזומן' },
+      { view: 'v_payments_cash_and_autoreturn_sum_by_person_he', label: 'דוח משולב של מזומן ומנויים', description: 'סיכום משולב לפי משפחה של מזומן וחיובי מנויים' },
     ],
   },
 ]
