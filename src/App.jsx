@@ -28,6 +28,7 @@ function Login({ onLogin }) {
       <label>סיסמה<input type="password" autoComplete="current-password" value={password} onChange={(event) => { setPassword(event.target.value); setError('') }}/></label>
       {error && <p className="login-error">{error}</p>}
       <button className="primary login-submit" type="submit">כניסה</button>
+      <div style={{textAlign:'center',marginTop:18}}><a href="https://kupa-support.pages.dev/systems.html" style={{display:'inline-block',color:'#006b62',textDecoration:'none'}}><img src="/kupa-logo.webp" width={104} height={104} alt="לוגו קופה של צדקה" style={{display:'block',width:104,height:104,objectFit:'contain',margin:'0 auto 6px'}}/><span>כל מערכות הקופה</span></a></div>
     </form>
   </main>
 }
